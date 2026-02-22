@@ -1,0 +1,4 @@
+ USE farmers_dashboard;
+ALTER TABLE products ADD COLUMN farmer_id INT NOT NULL DEFAULT 1;
+ALTER TABLE orders ADD COLUMN farmer_id INT NOT NULL DEFAULT 1; 
+ALTER TABLE customers ADD COLUMN farmer_id INT NOT NULL DEFAULT 1;
